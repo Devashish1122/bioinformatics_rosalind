@@ -1,1 +1,1 @@
-[AI Usage].()
+I only used ChatGPT to help plan and select different machine learning models for this project also including ANN, which was not planned at the beginning. It also helped me organize the Google Colab notebook into clear sections with proper headings and explanations. It helped me find out the topics that i can cover for the whole project. And at last, i also share the final documents to ChatGPT  asking it if any customization made to it can make it look more appealing.
