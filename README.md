@@ -1,4 +1,4 @@
-# bioinformatics_rosalind
+# bioinformatics
 
 #Devashish Patel
 #1002172191
